@@ -1,3 +1,1 @@
-```gitignore
-# No files to ignore - only source/config files present
-```
+(index.html is just a source file, no build artifacts, dependencies, or temp files in the changes)
